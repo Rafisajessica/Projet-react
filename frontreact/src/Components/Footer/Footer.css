@@ -1,0 +1,266 @@
+.footer {
+  width: 100%;
+  position: relative;
+  padding: 2rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.footer .videoDiv {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  z-index: -1;
+}
+
+.footer .videoDiv video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.footer .videoDiv::after {
+  content: '';
+  position: absolute;
+  background: rgba(90, 79, 207, 0.8);
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  mix-blend-mode: multiply;
+}
+
+.footer .secContent {
+  width: 100%;
+  height: max-content;
+  padding: 2rem initial;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: auto;
+  row-gap: 2rem;
+  z-index: 100;
+}
+
+.footer .contactDiv {
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center;
+  margin: auto;
+}
+
+.footer .contactDiv .text small {
+  font-size: 13px;
+  font-weight: 400;
+  color: white;
+  letter-spacing: 2px;
+}
+
+.footer .contactDiv .text h2 {
+  color: white;
+  font-size: 1.8rem;
+}
+
+.footer .contactDiv .inputDiv {
+  width: 100%;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+.footer .contactDiv .inputDiv input {
+  width: 100%;
+  padding: 0.5rem 0.6rem;
+  border-radius: 3rem;
+  border: 1px solid white;
+  outline: none;
+  background: transparent;
+  color: white;
+}
+
+.footer .contactDiv .inputDiv input::placeholder {
+  color: white;
+  opacity: 0.7;
+  font-size: 13px;
+}
+
+.footer .contactDiv .inputDiv .btn {
+  width: 100%;
+  justify-content: center;
+  color: white;
+  font-weight: 500;
+  gap: 0.5rem;
+  padding: 0.7rem 1.5rem;
+  background: #5a4fcf;
+  border: none;
+  border-radius: 3rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.footer .contactDiv .inputDiv .btn:hover {
+  background: #4537d4;
+}
+
+.footer .contactDiv .inputDiv .btn .icon {
+  font-size: 18px;
+}
+
+.footer .footerCard {
+  position: relative;
+  padding: 1rem 1rem 1rem;
+  gap: 2rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  width: 100%;
+  justify-content: center;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+.footer .footerCard .footerIntro {
+  flex-direction: column;
+  color: white;
+  gap: 1rem;
+}
+
+.footer .footerCard .footerIntro .logoDiv .logo {
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.footer .footerCard .footerIntro .logoDiv .logo .icon {
+  font-size: 35px;
+  color: #5a4fcf;
+}
+
+.footer .footerCard .footerIntro .footerParagraph {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+}
+
+.footer .footerCard .footerIntro .footerSocials {
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.footer .footerCard .footerIntro .footerSocials .icon {
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.footer .footerCard .footerIntro .footerSocials .icon:hover {
+  color: #5a4fcf;
+  transform: translateY(-5px);
+}
+
+.footer .footerCard .footerLinks {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  color: white;
+}
+
+.footer .footerCard .footerLinks .linkGroup .groupTitle {
+  display: block;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 0.5rem;
+  font-size: 14px;
+}
+
+.footer .footerCard .footerLinks .linkGroup .footerList {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.footer .footerCard .footerLinks .linkGroup .footerList:hover {
+  color: #5a4fcf;
+  transform: translateX(5px);
+}
+
+.footer .footerCard .footerLinks .linkGroup .footerList .icon {
+  font-size: 15px;
+}
+
+.footer .footerCard .footerDiv {
+  flex-direction: column;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #5a4fcf;
+  padding: 0.8rem;
+  text-align: center;
+}
+
+.footer .footerCard .footerDiv small {
+  font-size: 10px;
+  color: white;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media screen and (min-width: 500px) {
+  .footer .contactDiv .inputDiv {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .footer .contactDiv .inputDiv input {
+    width: 70%;
+  }
+
+  .footer .contactDiv .inputDiv .btn {
+    width: max-content;
+  }
+}
+
+@media screen and (min-width: 660px) {
+  .footer .footerCard {
+    padding: 2rem 1rem 5rem;
+  }
+}
+
+@media screen and (min-width: 840px) {
+  .footer .secContent {
+    max-width: 80%;
+  }
+
+  .footer .contactDiv {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .footer .contactDiv .inputDiv {
+    max-width: 50%;
+  }
+
+  .footer .footerCard {
+    padding: 3rem 2rem 6rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .footer .footerCard .footerLinks {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

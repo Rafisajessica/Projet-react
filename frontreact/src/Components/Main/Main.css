@@ -1,0 +1,141 @@
+.main {
+  padding: 4rem 0;
+  background: white;
+  margin-top: 0;
+}
+
+.main .secTitle {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.main .secTitle .title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.main .secTitle .title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: #5a4fcf;
+}
+
+.main .secContent {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 0 2rem;
+}
+
+.main .singleDestination {
+  background: white;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.main .singleDestination:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.main .imageDiv {
+  height: 200px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.main .imageDiv img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s ease;
+}
+
+.main .singleDestination:hover .imageDiv img {
+  transform: scale(1.1);
+}
+
+.main .cardInfo {
+  padding: 1.5rem;
+}
+
+.main .cardInfo .destTitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.main .cardInfo .continent {
+  gap: 0.5rem;
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.main .cardInfo .continent .icon {
+  color: #5a4fcf;
+  font-size: 1.2rem;
+}
+
+.main .fees {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.main .fees .grade small {
+  font-size: 0.8rem;
+  color: #5a4fcf;
+}
+
+.main .fees .price h5 {
+  font-size: 1.5rem;
+  color: #5a4fcf;
+  font-weight: 700;
+}
+
+.main .desc {
+  margin-bottom: 1rem;
+}
+
+.main .desc p {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+.main .btn {
+  width: 100%;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.8rem;
+  background: #5a4fcf;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.main .btn:hover {
+  background: #4537d4;
+}
+
+.main .btn .icon {
+  font-size: 1.2rem;
+}

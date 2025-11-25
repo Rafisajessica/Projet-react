@@ -1,0 +1,152 @@
+.navBarSection {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2000;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logoDiv .logo {
+  display: flex;
+  align-items: center;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logoDiv .logo .icon {
+  font-size: 35px;
+  color: #5a4fcf;
+  margin-right: 5px;
+}
+
+.logoDiv .logo h1 {
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+}
+
+/* Menu mobile - CACHÉ par défaut */
+.navBar {
+  position: absolute;
+  background: white;
+  height: max-content;
+  width: 80%;
+  border-radius: 1rem;
+  top: 6rem;
+  left: 50%;
+  padding: 1rem;
+  transform: translateX(-500%);
+  z-index: 2000;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+  transition: 0.5s ease-in-out;
+}
+
+/* Menu VISIBLE quand actif */
+.navBar.activeNavbar {
+  transform: translateX(-50%);
+}
+
+.navBar .navLists {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  margin: auto;
+  padding: 0.5rem 0;
+  gap: 1rem;
+  list-style: none;
+}
+
+.navBar .navLists .navItem {
+  padding: 0.5rem 0;
+}
+
+.navBar .navLists .navItem .navLink {
+  color: #333;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.navBar .navLists .navItem .navLink:hover {
+  color: #5a4fcf;
+}
+
+.navBar .navLists .btn {
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background: #5a4fcf;
+  border-radius: 3rem;
+  border: none;
+  cursor: pointer;
+}
+
+.navBar .navLists .btn a {
+  color: white;
+  font-weight: 600;
+}
+
+.navBar .navLists .btn:hover {
+  background: #4537d4;
+}
+
+/* Bouton fermer (X) */
+.navBar .closeNavbar {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  color: #5a4fcf;
+  cursor: pointer;
+}
+
+.navBar .closeNavbar .icon {
+  font-size: 2rem;
+}
+
+/* Bouton hamburger (3 points) */
+.toggleNavbar {
+  cursor: pointer;
+  color: #5a4fcf;
+}
+
+.toggleNavbar .icon {
+  font-size: 30px;
+}
+
+/* Desktop - Menu toujours visible */
+@media screen and (min-width: 768px) {
+  .toggleNavbar,
+  .closeNavbar {
+    display: none;
+  }
+  
+  .navBar {
+    position: initial;
+    transform: translateX(0) !important;
+    box-shadow: none;
+    background: transparent;
+    width: auto;
+  }
+  
+  .navBar .navLists {
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+  
+  .navBar .navLists .btn {
+    margin-top: 0;
+  }
+}
